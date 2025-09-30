@@ -81,7 +81,9 @@ def longest_sequence_test(sequence, block_size=8) -> float:
     max_run = 1
     curr_run = 1
 
-    for i in range(len(sequence) - 1):
+    print(sequence)
+
+    for i in range(len(sequence)):
         block_i += 1
         if block_i >= block_size:
             block_i = 0
